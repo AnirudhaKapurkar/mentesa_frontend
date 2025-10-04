@@ -1,0 +1,324 @@
+/* Layout */
+.dashboard-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Sidebar */
+/* Update sidebar color to match the purple theme */
+.sidebar {
+  width: 256px;
+  height: 100%;
+  background-color: #3f155b;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Update create bot button styling */
+.create-bot-btn {
+  margin: 1rem;
+  padding: 0.75rem;
+  background-color: white;
+  color: #4a1d96;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Update input fields styling */
+.input-field, .textarea-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #c4b5fd;
+  border-radius: 0.5rem;
+  background-color: transparent;
+  color: #4a1d96;
+}
+
+.input-field::placeholder, .textarea-field::placeholder {
+  color: #8b5cf6;
+  opacity: 0.7;
+}
+
+.input-container {
+  width: 100%;
+  max-width: 28rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.brand-title {
+  font-size: 3.75rem;
+  font-weight: 800;
+  color: #4a1d96;
+  letter-spacing: 1px;
+}
+
+/* Update avatar styling */
+.avatar {
+  width: 2rem;
+  height: 2rem;
+  background-color: #000000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+}
+
+/* Update footer styling */
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding: 0.5rem;
+  color: #6b7280;
+  font-size: 0.75rem;
+  background: none;
+}
+
+/* Add this at the top of your CSS file */
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Update these specific classes */
+.logo {
+  padding: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.brand-title {
+  font-size: 3.75rem;
+  font-weight: 800;
+  color: #1f2937;
+  letter-spacing: 1px;
+}
+
+.nav-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.create-bot-btn {
+  margin: 1rem;
+  padding: 0.75rem;
+  background-color: white;
+  color: #e11d48;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-section {
+  padding: 0.5rem 1rem;
+}
+
+.nav-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.nav-links {
+  margin-left: 1rem;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.5rem;
+  color: white;
+  text-decoration: none;
+}
+
+.bottom-links {
+  padding: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Main Content */
+.main-content {
+  flex-grow: 1;
+  background: linear-gradient(to bottom, #ddd6fe, white);
+  padding: 2rem;
+  position: relative;
+}
+
+.user-profile {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: #020913;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+}
+
+.content-center {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.brand-title {
+  font-size: 3.75rem;
+  font-weight: 800;
+  color: #1f2937;
+}
+
+.input-container {
+  width: 100%;
+  max-width: 28rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.input-field {
+  width: 100%;
+  height: 3rem;
+  padding: 0 1rem;
+  border: 2px solid #374151;
+  border-radius: 0.5rem;
+}
+
+.textarea-field {
+  width: 100%;
+  height: 8rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #374151;
+  border-radius: 0.5rem;
+  resize: none;
+}
+
+/* Mobile Styles */
+.mobile-menu-btn {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-btn {
+    display: block;
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 50;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 40;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+}
+
+/* Add these styles at the end of the file */
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding: 1rem;
+  color: #4b5563;
+  font-size: 0.875rem;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Update brand title color to match the deep violet shade */
+.brand-title {
+  font-size: 3.75rem;
+  font-weight: 800;
+  color: #1d0b38;  /* Darker violet shade */
+  letter-spacing: 1px;
+}
+
+/* Update input fields styling to match the violet borders and background */
+.input-field, .textarea-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid #39226d;  /* Updated to medium violet border */
+  border-radius: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 0 1px rgba(139, 92, 246, 0.2);  /* Added subtle violet glow */
+  color: #4c1d95;
+}
+
+.input-field:focus, .textarea-field:focus {
+  outline: none;
+  border-color: #3e256b;  /* Slightly darker violet on focus */
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.3);
+}
+
+.input-field::placeholder, .textarea-field::placeholder {
+  color: #301858;  /* Medium violet for placeholder text */
+  opacity: 0.7;
+}
+
+/* Update main content background to match the violet gradient */
+.main-content {
+  flex-grow: 1;
+  background: linear-gradient(to bottom, #ede9fe, #f5f3ff);  /* Subtle violet gradient */
+  padding: 2rem;
+  position: relative;
+}
